@@ -1,5 +1,5 @@
 window.__ORCID_SNAPSHOT__ = {
-  "fetched": "2026-11-16T10:55:15.159Z",
+  "fetched": "2026-11-23T12:08:40.422Z",
   "records": [
     {
       "title": "Emphasizing other-focused over self-focused goals elicits more high-engagement strategies and less expressive suppression when regulating others’ emotions",
