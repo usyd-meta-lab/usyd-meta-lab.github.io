@@ -39,12 +39,12 @@
       flex:1; min-width:0; padding:12px 20px; border:1.5px solid var(--color-border, #dcdcd8); border-radius:100px;
       background:var(--color-bg-warm, #f2f2f0); font:inherit; font-size:0.875rem; color:var(--color-text, #1f1f1f); outline:none;
     }
-    #ml-gate input:focus { border-color:var(--color-accent, #c8956c); }
+    #ml-gate input:focus { border-color:var(--color-accent, #6f6f6f); }
     #ml-gate button {
       padding:12px 26px; border:0; border-radius:100px; cursor:pointer; font:inherit; font-size:0.875rem; font-weight:500;
       background:var(--color-bg-dark, #1f1f1f); color:var(--color-bg, #fafaf9);
     }
-    #ml-gate button:focus-visible { outline:2px solid var(--color-accent, #c8956c); outline-offset:3px; }
+    #ml-gate button:focus-visible { outline:2px solid var(--color-accent, #6f6f6f); outline-offset:3px; }
     #ml-gate .g-error { min-height:1.4em; margin-top:12px; font-size:0.82rem; color:#a5574c; }
   `;
   document.head.appendChild(style);
