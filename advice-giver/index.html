@@ -17,8 +17,8 @@
   --color-text:      #1f1f1f;
   --color-text-muted:#555555;
   --color-text-light:#8a8a8a;
-  --color-accent:    #c8956c;
-  --color-accent-h:  #b07a52;
+  --color-accent:    #6f6f6f;
+  --color-accent-h:  #4a4a4a;
   --color-border:    #dcdcd8;
   --font-display:    'Playfair Display', Georgia, serif;
   --font-body:       'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -100,15 +100,15 @@ body { font-family: var(--font-body); color: var(--color-text); -webkit-font-smo
     </div>
   </div>
 
-  <div class="label" id="lblL"><span class="dot" style="background:#c8956c"></span><b>You</b> &middot; regulator</div>
+  <div class="label" id="lblL"><span class="dot" style="background:#6f6f6f"></span><b>You</b> &middot; regulator</div>
   <div class="label" id="lblR"><span class="dot" style="background:#1f1f1f"></span><b>Partner</b> &middot; target</div>
 
   <div class="ffclock" id="ffClock" aria-hidden="true">
     <svg viewBox="-50 -50 100 100">
-      <circle r="46" fill="#fafaf9" stroke="#c8956c" stroke-width="4"/>
+      <circle r="46" fill="#fafaf9" stroke="#6f6f6f" stroke-width="4"/>
       <g id="ffTicks"></g>
       <line id="ffHour" x1="0" y1="0" x2="0" y2="-22" stroke="#1f1f1f" stroke-width="4.5" stroke-linecap="round"/>
-      <line id="ffMin" x1="0" y1="0" x2="0" y2="-34" stroke="#b07a52" stroke-width="3" stroke-linecap="round"/>
+      <line id="ffMin" x1="0" y1="0" x2="0" y2="-34" stroke="#4a4a4a" stroke-width="3" stroke-linecap="round"/>
       <circle r="4" fill="#1f1f1f"/>
     </svg>
     <span>and so on for every image</span>
@@ -132,7 +132,7 @@ if (typeof THREE === 'undefined') { document.getElementById('fail').style.displa
 /* ---------- palette (matches usyd-meta-lab.github.io) ---------- */
 const C = {
   text: '#1f1f1f', bg: '#fafaf9', warm: '#f2f2f0', card: '#eaeae7', dark: '#1f1f1f', muted: '#555555', light: '#8a8a8a',
-  accent: '#c8956c', accentH: '#b07a52', border: '#dcdcd8', red: '#b03a2e', green: '#2e9e4f'
+  accent: '#6f6f6f', accentH: '#4a4a4a', border: '#dcdcd8', red: '#b03a2e', green: '#2e9e4f'
 };
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -234,23 +234,23 @@ const ROOM_W = 6.4, ROOM_D = 4.4, ROOM_H = 3.2;
 [-1, 1].forEach(s => {
   const cx = s * 3.4;
   scene.add(at(box(ROOM_W, 0.2, ROOM_D, '#eaeae7'), cx, -0.1, 0));
-  scene.add(at(box(ROOM_W, 0.2, 0.05, s < 0 ? '#c8956c' : '#555555'), cx, -0.1, ROOM_D / 2 + 0.02));
+  scene.add(at(box(ROOM_W, 0.2, 0.05, s < 0 ? '#6f6f6f' : '#555555'), cx, -0.1, ROOM_D / 2 + 0.02));
   scene.add(at(box(ROOM_W, ROOM_H, 0.15, '#f2f2f0'), cx, ROOM_H / 2, -ROOM_D / 2 + 0.075));
   scene.add(at(box(ROOM_W, 0.16, 0.18, '#dcdcd8'), cx, 0.08, -ROOM_D / 2 + 0.16));        // skirting
   // window
   const wx = s * 5.5;
-  scene.add(at(box(1.3, 1.3, 0.06, '#d9c6ad'), wx, 2.0, -ROOM_D / 2 + 0.17));
-  scene.add(at(box(1.12, 1.12, 0.05, '#fffaf2'), wx, 2.0, -ROOM_D / 2 + 0.2));
-  scene.add(at(box(0.03, 1.12, 0.06, '#d9c6ad'), wx, 2.0, -ROOM_D / 2 + 0.22));
-  scene.add(at(box(1.12, 0.03, 0.06, '#d9c6ad'), wx, 2.0, -ROOM_D / 2 + 0.22));
+  scene.add(at(box(1.3, 1.3, 0.06, '#d6d6d2'), wx, 2.0, -ROOM_D / 2 + 0.17));
+  scene.add(at(box(1.12, 1.12, 0.05, '#f4f6f7'), wx, 2.0, -ROOM_D / 2 + 0.2));
+  scene.add(at(box(0.03, 1.12, 0.06, '#d6d6d2'), wx, 2.0, -ROOM_D / 2 + 0.22));
+  scene.add(at(box(1.12, 0.03, 0.06, '#d6d6d2'), wx, 2.0, -ROOM_D / 2 + 0.22));
   // desk
-  scene.add(at(box(3.25, 0.08, 1.4, '#d9c6ad'), s * 2.925, 0.92, -1.4));
-  scene.add(at(box(3.2, 0.7, 0.04, '#c9b49b'), s * 2.925, 0.55, -2.05));
-  scene.add(at(box(0.08, 0.9, 1.3, '#c9b49b'), s * 1.38, 0.45, -1.4));
+  scene.add(at(box(3.25, 0.08, 1.4, '#d6d6d2'), s * 2.925, 0.92, -1.4));
+  scene.add(at(box(3.2, 0.7, 0.04, '#bdbdb8'), s * 2.925, 0.55, -2.05));
+  scene.add(at(box(0.08, 0.9, 1.3, '#bdbdb8'), s * 1.38, 0.45, -1.4));
 });
 /* the wall between the rooms */
-scene.add(at(box(0.4, 3.4, ROOM_D, '#cdb9a2'), 0, 1.7, 0));
-scene.add(at(box(0.42, 0.05, ROOM_D + 0.02, '#b39d85'), 0, 3.42, 0));
+scene.add(at(box(0.4, 3.4, ROOM_D, '#c4c4bf'), 0, 1.7, 0));
+scene.add(at(box(0.42, 0.05, ROOM_D + 0.02, '#a3a39e'), 0, 3.42, 0));
 
 /* ---------- canvas screens ---------- */
 const W = 800, H = 500;
@@ -289,8 +289,8 @@ const monL = makeMonitor(-1, scrL), monR = makeMonitor(1, scrR);
 scene.add(monL, monR);
 
 /* keyboards */
-const kbL = at(box(0.9, 0.04, 0.28, '#e8dcc9'), -4.0, 0.98, -1.0);
-const kbR = at(box(0.9, 0.04, 0.28, '#e8dcc9'), 4.0, 0.98, -1.0);
+const kbL = at(box(0.9, 0.04, 0.28, '#e4e4e0'), -4.0, 0.98, -1.0);
+const kbR = at(box(0.9, 0.04, 0.28, '#e4e4e0'), 4.0, 0.98, -1.0);
 scene.add(kbL, kbR);
 
 /* people */
@@ -335,7 +335,7 @@ function buildChair(side) {
   g.add(at(cyl(0.34, 0.34, 0.05, '#555555', 24), 0, 0.03, -0.02));
   return g;
 }
-const pL = buildPerson(-1, '#c8956c', '#1f1f1f', '#e7c7a6');
+const pL = buildPerson(-1, '#6f6f6f', '#1f1f1f', '#e7c7a6');
 const pR = buildPerson(1, '#1f1f1f', '#555555', '#cfa07c');
 scene.add(pL.root, pR.root, buildChair(-1), buildChair(1));
 
@@ -359,7 +359,7 @@ const lineGeo = new THREE.BufferGeometry();
   for (let i = 0; i <= LN; i++) { bez(i / LN, v, false); pos.set([v.x, v.y, v.z], i * 3); }
   lineGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
 }
-const lineMat = new THREE.LineDashedMaterial({ color: 0xc8956c, dashSize: 0.16, gapSize: 0.13, transparent: true, opacity: 0.9 });
+const lineMat = new THREE.LineDashedMaterial({ color: 0x6f6f6f, dashSize: 0.16, gapSize: 0.13, transparent: true, opacity: 0.9 });
 const channel = new THREE.Line(lineGeo, lineMat);
 channel.computeLineDistances();
 scene.add(channel);
@@ -370,8 +370,8 @@ const lock = new THREE.Group();
   const body = box(0.5, 0.4, 0.24, '#1f1f1f'); body.position.y = 0;
   const shackle = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.045, 10, 24, Math.PI), mat('#555555'));
   shackle.position.y = 0.2; shackle.castShadow = true;
-  const key = cyl(0.045, 0.045, 0.26, '#c8956c', 12); key.rotation.x = Math.PI / 2; key.position.z = 0.0;
-  const hole = ball(0.05, '#c8956c'); hole.position.set(0, 0.03, 0.125);
+  const key = cyl(0.045, 0.045, 0.26, '#6f6f6f', 12); key.rotation.x = Math.PI / 2; key.position.z = 0.0;
+  const hole = ball(0.05, '#6f6f6f'); hole.position.set(0, 0.03, 0.125);
   lock.add(body, shackle, hole);
   lock.position.set(0, 4.1, -1.1);
   lock.visible = false;
@@ -382,7 +382,7 @@ const lock = new THREE.Group();
 function glowTex() {
   const c = document.createElement('canvas'); c.width = c.height = 128;
   const x = c.getContext('2d'), g = x.createRadialGradient(64, 64, 0, 64, 64, 64);
-  g.addColorStop(0, 'rgba(200,149,108,.95)'); g.addColorStop(.35, 'rgba(200,149,108,.35)'); g.addColorStop(1, 'rgba(200,149,108,0)');
+  g.addColorStop(0, 'rgba(111,111,111,.95)'); g.addColorStop(.35, 'rgba(111,111,111,.35)'); g.addColorStop(1, 'rgba(111,111,111,0)');
   x.fillStyle = g; x.fillRect(0, 0, 128, 128);
   return new THREE.CanvasTexture(c);
 }
@@ -490,7 +490,7 @@ const pData = [];
     { n: 190, x: [1.6, 4.2], y: [1.0, 2.9], z: [-1.6, -1.1] },     // monitor
     { n: 80, x: [1.3, 4.5], y: [0.85, 1.0], z: [-2.0, -0.8] }      // desk and keyboard
   ];
-  const cols = ['#c8956c', '#1f1f1f', '#555555', '#dcdcd8', '#d9c6ad', '#b07a52'].map(c => new THREE.Color(c));
+  const cols = ['#6f6f6f', '#1f1f1f', '#555555', '#dcdcd8', '#d6d6d2', '#4a4a4a'].map(c => new THREE.Color(c));
   regions.forEach(r => {
     for (let i = 0; i < r.n; i++) {
       const p = { x: lerp(r.x[0], r.x[1], rnd()), y: lerp(r.y[0], r.y[1], rnd()), z: lerp(r.z[0], r.z[1], rnd()) };
