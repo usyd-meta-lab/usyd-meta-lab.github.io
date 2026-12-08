@@ -11,7 +11,7 @@
 <style>
 :root {
   --color-bg:        #ffffff;
-  --color-bg-warm:   #f2f2f0;
+  --color-bg-warm:   #f6f6f6;
   --color-bg-card:   #eaeae7;
   --color-bg-dark:   #161616;
   --color-text:      #161616;
@@ -134,7 +134,7 @@ if (typeof THREE === 'undefined') { document.getElementById('fail').style.displa
 
 /* ---------- palette (matches usyd-meta-lab.github.io) ---------- */
 const C = {
-  text: '#161616', bg: '#ffffff', warm: '#f2f2f0', card: '#eaeae7', dark: '#161616', muted: '#3e3e3e', light: '#6e6e6e',
+  text: '#161616', bg: '#ffffff', warm: '#f6f6f6', card: '#eaeae7', dark: '#161616', muted: '#3e3e3e', light: '#6e6e6e',
   accent: '#6e6e6e', accentH: '#3e3e3e', border: '#dcdcd8', red: '#b03a2e', green: '#2e9e4f'
 };
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -238,7 +238,7 @@ const ROOM_W = 6.4, ROOM_D = 4.4, ROOM_H = 3.2;
   const cx = s * 3.4;
   scene.add(at(box(ROOM_W, 0.2, ROOM_D, '#eaeae7'), cx, -0.1, 0));
   scene.add(at(box(ROOM_W, 0.2, 0.05, s < 0 ? '#6e6e6e' : '#3e3e3e'), cx, -0.1, ROOM_D / 2 + 0.02));
-  scene.add(at(box(ROOM_W, ROOM_H, 0.15, '#f2f2f0'), cx, ROOM_H / 2, -ROOM_D / 2 + 0.075));
+  scene.add(at(box(ROOM_W, ROOM_H, 0.15, '#f6f6f6'), cx, ROOM_H / 2, -ROOM_D / 2 + 0.075));
   scene.add(at(box(ROOM_W, 0.16, 0.18, '#dcdcd8'), cx, 0.08, -ROOM_D / 2 + 0.16));        // skirting
   // window
   const wx = s * 5.5;
