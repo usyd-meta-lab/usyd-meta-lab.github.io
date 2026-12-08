@@ -37,7 +37,7 @@
     #ml-gate form { display:flex; gap:8px; }
     #ml-gate input {
       flex:1; min-width:0; padding:12px 20px; border:1.5px solid var(--color-border, #dcdcd8); border-radius:100px;
-      background:var(--color-bg-warm, #f6f6f6); font:inherit; font-size:0.875rem; color:var(--color-text, #161616); outline:none;
+      background:var(--color-bg-warm, #fafafa); font:inherit; font-size:0.875rem; color:var(--color-text, #161616); outline:none;
     }
     #ml-gate input:focus { border-color:var(--color-accent, #7a1f2e); }
     #ml-gate button {
