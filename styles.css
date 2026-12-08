@@ -747,6 +747,16 @@ img {
     margin-bottom: 48px;
 }
 
+.hero-tagline {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.5rem;
+    line-height: 1.4;
+    color: var(--color-text);
+    margin-bottom: 16px;
+}
+
 /* Fade Elements Animation */
 .reveal-fade {
     opacity: 0;
