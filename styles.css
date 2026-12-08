@@ -993,8 +993,7 @@ img {
 
 /* --- Research Section --- */
 .section-research {
-    background-color: var(--color-bg);
-    border-top: 1px solid var(--color-border);
+    background-color: var(--color-bg-warm);
 }
 
 .research-grid {
@@ -1005,7 +1004,6 @@ img {
 
 .research-card {
     background-color: var(--color-bg);
-    border: 1px solid var(--color-border);
     border-radius: 24px;
     padding: 40px;
     transition: all 0.5s var(--ease-out-expo);
