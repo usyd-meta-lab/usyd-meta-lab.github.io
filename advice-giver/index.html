@@ -10,16 +10,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
-  --color-bg:        #fcf6ef;
-  --color-bg-warm:   #f6f0e9;
-  --color-bg-card:   #f0e8dd;
-  --color-bg-dark:   #2b180a;
-  --color-text:      #2b180a;
-  --color-text-muted:#6b5a4a;
-  --color-text-light:#9a8a7a;
+  --color-bg:        #fafaf9;
+  --color-bg-warm:   #f2f2f0;
+  --color-bg-card:   #eaeae7;
+  --color-bg-dark:   #1f1f1f;
+  --color-text:      #1f1f1f;
+  --color-text-muted:#555555;
+  --color-text-light:#8a8a8a;
   --color-accent:    #c8956c;
   --color-accent-h:  #b07a52;
-  --color-border:    #e0d4c6;
+  --color-border:    #dcdcd8;
   --font-display:    'Playfair Display', Georgia, serif;
   --font-body:       'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --ease:            cubic-bezier(0.16, 1, 0.3, 1);
@@ -37,7 +37,7 @@ body { font-family: var(--font-body); color: var(--color-text); -webkit-font-smo
 .ctrl { display: flex; gap: 6px; align-items: center; }
 .ib, .speed {
   height: 34px; min-width: 34px; border-radius: 999px; border: 1px solid var(--color-border);
-  background: rgba(252, 246, 239, .92); color: var(--color-text); cursor: pointer;
+  background: rgba(250, 250, 249, .92); color: var(--color-text); cursor: pointer;
   display: inline-flex; align-items: center; justify-content: center;
   font: 500 12px var(--font-body); transition: background .25s var(--ease), border-color .25s var(--ease);
 }
@@ -49,7 +49,7 @@ body { font-family: var(--font-body); color: var(--color-text); -webkit-font-smo
 /* room labels */
 .label {
   position: absolute; transform: translate(-50%, -100%); z-index: 2; pointer-events: none;
-  background: rgba(252, 246, 239, .92); border: 1px solid var(--color-border); border-radius: 999px;
+  background: rgba(250, 250, 249, .92); border: 1px solid var(--color-border); border-radius: 999px;
   padding: 5px 12px; font-size: 12px; font-weight: 500; color: var(--color-text-muted); white-space: nowrap;
   transition: opacity .5s var(--ease), color .5s var(--ease);
 }
@@ -58,14 +58,14 @@ body { font-family: var(--font-body); color: var(--color-text); -webkit-font-smo
 
 /* small clock shown while the trials repeat */
 .ffclock { position: absolute; top: 12px; right: 14px; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; opacity: 0; pointer-events: none; }
-.ffclock svg { width: 64px; height: 64px; display: block; filter: drop-shadow(0 4px 10px rgba(43, 24, 10, .12)); }
-.ffclock span { font: 500 11.5px var(--font-body); color: var(--color-text-muted); background: rgba(252, 246, 239, .92); border: 1px solid var(--color-border); border-radius: 999px; padding: 3px 10px; }
+.ffclock svg { width: 64px; height: 64px; display: block; filter: drop-shadow(0 4px 10px rgba(31, 31, 31, .12)); }
+.ffclock span { font: 500 11.5px var(--font-body); color: var(--color-text-muted); background: rgba(250, 250, 249, .92); border: 1px solid var(--color-border); border-radius: 999px; padding: 3px 10px; }
 
 /* caption */
 .caption {
   position: absolute; left: 16px; bottom: 16px; z-index: 3; width: min(450px, calc(100% - 32px));
-  background: rgba(252, 246, 239, .95); border: 1px solid var(--color-border); border-radius: 14px;
-  padding: 14px 18px 16px; box-shadow: 0 10px 34px rgba(43, 24, 10, .08);
+  background: rgba(250, 250, 249, .95); border: 1px solid var(--color-border); border-radius: 14px;
+  padding: 14px 18px 16px; box-shadow: 0 10px 34px rgba(31, 31, 31, .08);
 }
 .caption .tag { font-size: 11px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--color-accent-h); margin-bottom: 4px; }
 .caption h2 { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.2; margin-bottom: 6px; }
@@ -101,15 +101,15 @@ body { font-family: var(--font-body); color: var(--color-text); -webkit-font-smo
   </div>
 
   <div class="label" id="lblL"><span class="dot" style="background:#c8956c"></span><b>You</b> &middot; regulator</div>
-  <div class="label" id="lblR"><span class="dot" style="background:#2b180a"></span><b>Partner</b> &middot; target</div>
+  <div class="label" id="lblR"><span class="dot" style="background:#1f1f1f"></span><b>Partner</b> &middot; target</div>
 
   <div class="ffclock" id="ffClock" aria-hidden="true">
     <svg viewBox="-50 -50 100 100">
-      <circle r="46" fill="#fcf6ef" stroke="#c8956c" stroke-width="4"/>
+      <circle r="46" fill="#fafaf9" stroke="#c8956c" stroke-width="4"/>
       <g id="ffTicks"></g>
-      <line id="ffHour" x1="0" y1="0" x2="0" y2="-22" stroke="#2b180a" stroke-width="4.5" stroke-linecap="round"/>
+      <line id="ffHour" x1="0" y1="0" x2="0" y2="-22" stroke="#1f1f1f" stroke-width="4.5" stroke-linecap="round"/>
       <line id="ffMin" x1="0" y1="0" x2="0" y2="-34" stroke="#b07a52" stroke-width="3" stroke-linecap="round"/>
-      <circle r="4" fill="#2b180a"/>
+      <circle r="4" fill="#1f1f1f"/>
     </svg>
     <span>and so on for every image</span>
   </div>
@@ -131,8 +131,8 @@ if (typeof THREE === 'undefined') { document.getElementById('fail').style.displa
 
 /* ---------- palette (matches usyd-meta-lab.github.io) ---------- */
 const C = {
-  text: '#2b180a', bg: '#fcf6ef', warm: '#f6f0e9', card: '#f0e8dd', dark: '#2b180a', muted: '#6b5a4a', light: '#9a8a7a',
-  accent: '#c8956c', accentH: '#b07a52', border: '#e0d4c6', red: '#b03a2e', green: '#2e9e4f'
+  text: '#1f1f1f', bg: '#fafaf9', warm: '#f2f2f0', card: '#eaeae7', dark: '#1f1f1f', muted: '#555555', light: '#8a8a8a',
+  accent: '#c8956c', accentH: '#b07a52', border: '#dcdcd8', red: '#b03a2e', green: '#2e9e4f'
 };
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -233,10 +233,10 @@ const at = (o, x, y, z) => { o.position.set(x, y, z); return o; };
 const ROOM_W = 6.4, ROOM_D = 4.4, ROOM_H = 3.2;
 [-1, 1].forEach(s => {
   const cx = s * 3.4;
-  scene.add(at(box(ROOM_W, 0.2, ROOM_D, '#f0e8dd'), cx, -0.1, 0));
-  scene.add(at(box(ROOM_W, 0.2, 0.05, s < 0 ? '#c8956c' : '#6b5a4a'), cx, -0.1, ROOM_D / 2 + 0.02));
-  scene.add(at(box(ROOM_W, ROOM_H, 0.15, '#f6f0e9'), cx, ROOM_H / 2, -ROOM_D / 2 + 0.075));
-  scene.add(at(box(ROOM_W, 0.16, 0.18, '#e0d4c6'), cx, 0.08, -ROOM_D / 2 + 0.16));        // skirting
+  scene.add(at(box(ROOM_W, 0.2, ROOM_D, '#eaeae7'), cx, -0.1, 0));
+  scene.add(at(box(ROOM_W, 0.2, 0.05, s < 0 ? '#c8956c' : '#555555'), cx, -0.1, ROOM_D / 2 + 0.02));
+  scene.add(at(box(ROOM_W, ROOM_H, 0.15, '#f2f2f0'), cx, ROOM_H / 2, -ROOM_D / 2 + 0.075));
+  scene.add(at(box(ROOM_W, 0.16, 0.18, '#dcdcd8'), cx, 0.08, -ROOM_D / 2 + 0.16));        // skirting
   // window
   const wx = s * 5.5;
   scene.add(at(box(1.3, 1.3, 0.06, '#d9c6ad'), wx, 2.0, -ROOM_D / 2 + 0.17));
@@ -277,9 +277,9 @@ function makeMonitor(side, screen) {
   const g = new THREE.Group();
   g.position.set(side * 2.9, 0.96, -1.3);
   g.rotation.y = side * 0.4;
-  g.add(at(box(2.56, 1.66, 0.09, '#2b180a'), 0, 1.09, 0));
-  g.add(at(box(0.12, 0.28, 0.1, '#2b180a'), 0, 0.14, -0.02));
-  g.add(at(box(0.62, 0.04, 0.36, '#2b180a'), 0, 0.02, 0));
+  g.add(at(box(2.56, 1.66, 0.09, '#1f1f1f'), 0, 1.09, 0));
+  g.add(at(box(0.12, 0.28, 0.1, '#1f1f1f'), 0, 0.14, -0.02));
+  g.add(at(box(0.62, 0.04, 0.36, '#1f1f1f'), 0, 0.02, 0));
   const scr = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 1.5), new THREE.MeshBasicMaterial({ map: screen.tex }));
   scr.position.set(0, 1.09, 0.047);
   g.add(scr);
@@ -298,11 +298,11 @@ function buildPerson(side, shirt, hair, skin) {
   const root = new THREE.Group();
   root.position.set(side * 4.9, 0, -1.0);
   root.rotation.y = side < 0 ? Math.PI / 2 : -Math.PI / 2;
-  const trousers = '#6b5a4a';
+  const trousers = '#555555';
   [-0.13, 0.13].forEach(sx => {
     root.add(at(box(0.2, 0.2, 0.62, trousers), sx, 0.66, 0.28));
     root.add(at(box(0.18, 0.6, 0.18, trousers), sx, 0.3, 0.58));
-    root.add(at(box(0.2, 0.08, 0.32, '#2b180a'), sx, 0.04, 0.66));
+    root.add(at(box(0.2, 0.08, 0.32, '#1f1f1f'), sx, 0.04, 0.66));
   });
   root.add(at(box(0.5, 0.2, 0.34, trousers), 0, 0.66, 0));
   const torso = new THREE.Group(); torso.position.set(0, 0.74, 0); root.add(torso);
@@ -312,7 +312,7 @@ function buildPerson(side, shirt, hair, skin) {
   head.add(at(ball(0.2, skin), 0, 0.2, 0));
   const hairM = new THREE.Mesh(new THREE.SphereGeometry(0.226, 24, 12, 0, Math.PI * 2, 0, Math.PI * 0.5), mat(hair));
   hairM.position.set(0, 0.215, -0.03); hairM.rotation.x = -0.45; hairM.castShadow = false; head.add(hairM);
-  [-0.075, 0.075].forEach(ex => head.add(at(ball(0.026, '#2b180a'), ex, 0.22, 0.185)));
+  [-0.075, 0.075].forEach(ex => head.add(at(ball(0.026, '#1f1f1f'), ex, 0.22, 0.185)));
   const shoulders = [], elbows = [];
   [-1, 1].forEach(sx => {
     const sh = new THREE.Group(); sh.position.set(sx * 0.3, 0.62, 0); sh.rotation.x = -0.9; torso.add(sh);
@@ -329,14 +329,14 @@ function buildChair(side) {
   const g = new THREE.Group();
   g.position.set(side * 4.9, 0, -1.0);
   g.rotation.y = side < 0 ? Math.PI / 2 : -Math.PI / 2;
-  g.add(at(box(0.64, 0.08, 0.64, '#9a8a7a'), 0, 0.5, -0.02));
-  g.add(at(box(0.64, 0.62, 0.07, '#9a8a7a'), 0, 0.86, -0.34));
-  g.add(at(cyl(0.04, 0.04, 0.46, '#6b5a4a', 10), 0, 0.25, -0.02));
-  g.add(at(cyl(0.34, 0.34, 0.05, '#6b5a4a', 24), 0, 0.03, -0.02));
+  g.add(at(box(0.64, 0.08, 0.64, '#8a8a8a'), 0, 0.5, -0.02));
+  g.add(at(box(0.64, 0.62, 0.07, '#8a8a8a'), 0, 0.86, -0.34));
+  g.add(at(cyl(0.04, 0.04, 0.46, '#555555', 10), 0, 0.25, -0.02));
+  g.add(at(cyl(0.34, 0.34, 0.05, '#555555', 24), 0, 0.03, -0.02));
   return g;
 }
-const pL = buildPerson(-1, '#c8956c', '#2b180a', '#e7c7a6');
-const pR = buildPerson(1, '#2b180a', '#6b5a4a', '#cfa07c');
+const pL = buildPerson(-1, '#c8956c', '#1f1f1f', '#e7c7a6');
+const pR = buildPerson(1, '#1f1f1f', '#555555', '#cfa07c');
 scene.add(pL.root, pR.root, buildChair(-1), buildChair(1));
 
 /* everything on the partner's side that dissolves in the reveal (the chair stays) */
@@ -367,8 +367,8 @@ scene.add(channel);
 /* padlock that blocks the channel on Observe trials */
 const lock = new THREE.Group();
 {
-  const body = box(0.5, 0.4, 0.24, '#2b180a'); body.position.y = 0;
-  const shackle = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.045, 10, 24, Math.PI), mat('#6b5a4a'));
+  const body = box(0.5, 0.4, 0.24, '#1f1f1f'); body.position.y = 0;
+  const shackle = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.045, 10, 24, Math.PI), mat('#555555'));
   shackle.position.y = 0.2; shackle.castShadow = true;
   const key = cyl(0.045, 0.045, 0.26, '#c8956c', 12); key.rotation.x = Math.PI / 2; key.position.z = 0.0;
   const hole = ball(0.05, '#c8956c'); hole.position.set(0, 0.03, 0.125);
@@ -411,7 +411,7 @@ function drawFace(ctx, cx, cy, r, score) {
 function bubbleTex(kind, score) {
   const c = document.createElement('canvas'); c.width = 160; c.height = 140;
   const x = c.getContext('2d');
-  x.shadowColor = 'rgba(43,24,10,.25)'; x.shadowBlur = 10; x.shadowOffsetY = 4;
+  x.shadowColor = 'rgba(31, 31, 31,.25)'; x.shadowBlur = 10; x.shadowOffsetY = 4;
   x.fillStyle = kind === 'advice' ? C.accent : '#ffffff';
   rr(x, 14, 10, 132, 96, 28); x.fill();
   x.beginPath(); x.moveTo(40, 100); x.lineTo(34, 128); x.lineTo(68, 104); x.closePath(); x.fill();
@@ -490,7 +490,7 @@ const pData = [];
     { n: 190, x: [1.6, 4.2], y: [1.0, 2.9], z: [-1.6, -1.1] },     // monitor
     { n: 80, x: [1.3, 4.5], y: [0.85, 1.0], z: [-2.0, -0.8] }      // desk and keyboard
   ];
-  const cols = ['#c8956c', '#2b180a', '#6b5a4a', '#e0d4c6', '#d9c6ad', '#b07a52'].map(c => new THREE.Color(c));
+  const cols = ['#c8956c', '#1f1f1f', '#555555', '#dcdcd8', '#d9c6ad', '#b07a52'].map(c => new THREE.Color(c));
   regions.forEach(r => {
     for (let i = 0; i < r.n; i++) {
       const p = { x: lerp(r.x[0], r.x[1], rnd()), y: lerp(r.y[0], r.y[1], rnd()), z: lerp(r.z[0], r.z[1], rnd()) };
@@ -806,8 +806,8 @@ function rightWait(ctx, t, s) {
   ctx.save(); ctx.globalAlpha = 1 - smooth(t, tr.imgOn, tr.imgOn + 0.35);
   ctx.fillStyle = C.bg; ctx.fillRect(0, 42, W, H - 42);
   ctx.restore();
-  ctx.save(); ctx.globalAlpha = 0.85; ctx.fillStyle = 'rgba(43,24,10,.7)'; rr(ctx, 230, 446, 340, 32, 16); ctx.fill();
-  ctx.globalAlpha = 1; text(ctx, 'Placeholder, not a real stimulus', 400, 467, F(500, 15), '#f0e8dd');
+  ctx.save(); ctx.globalAlpha = 0.85; ctx.fillStyle = 'rgba(31, 31, 31,.7)'; rr(ctx, 230, 446, 340, 32, 16); ctx.fill();
+  ctx.globalAlpha = 1; text(ctx, 'Placeholder, not a real stimulus', 400, 467, F(500, 15), '#eaeae7');
   ctx.restore();
 }
 function rightRate(ctx, t, s) {
@@ -941,7 +941,7 @@ const ffClock = $('ffClock'), ffHour = $('ffHour'), ffMin = $('ffMin');
     const a = i * Math.PI / 6, l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
     l.setAttribute('x1', 38 * Math.sin(a)); l.setAttribute('y1', -38 * Math.cos(a));
     l.setAttribute('x2', 42 * Math.sin(a)); l.setAttribute('y2', -42 * Math.cos(a));
-    l.setAttribute('stroke', '#9a8a7a'); l.setAttribute('stroke-width', 2); g.appendChild(l);
+    l.setAttribute('stroke', '#8a8a8a'); l.setAttribute('stroke-width', 2); g.appendChild(l);
   }
 }
 
@@ -969,8 +969,8 @@ function updateHud(s) {
   const wide = camDist > 12.5;
   placeLabel(lblL, -3.4, 3.65, -1.0, wide);
   const gone = t > D0 + 2.4;
-  if (gone && !lblR.dataset.gone) { lblR.dataset.gone = 1; lblR.innerHTML = '<span class="dot" style="background:#e0d4c6"></span><b>No partner</b>'; }
-  if (!gone && lblR.dataset.gone) { delete lblR.dataset.gone; lblR.innerHTML = '<span class="dot" style="background:#2b180a"></span><b>Partner</b> &middot; target'; }
+  if (gone && !lblR.dataset.gone) { lblR.dataset.gone = 1; lblR.innerHTML = '<span class="dot" style="background:#dcdcd8"></span><b>No partner</b>'; }
+  if (!gone && lblR.dataset.gone) { delete lblR.dataset.gone; lblR.innerHTML = '<span class="dot" style="background:#1f1f1f"></span><b>Partner</b> &middot; target'; }
   placeLabel(lblR, 3.4, 3.65, -1.0, wide);
 }
 

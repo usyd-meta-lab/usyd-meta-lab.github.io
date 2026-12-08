@@ -25,24 +25,24 @@
     .ml-locked body { overflow:hidden; }
     #ml-gate {
       position:fixed; inset:0; z-index:2000; display:flex; align-items:center; justify-content:center;
-      background:var(--color-bg, #fcf6ef); transition:opacity 0.5s cubic-bezier(0.16,1,0.3,1);
+      background:var(--color-bg, #fafaf9); transition:opacity 0.5s cubic-bezier(0.16,1,0.3,1);
     }
     #ml-gate.out { opacity:0; pointer-events:none; }
     #ml-gate .g-inner { text-align:center; max-width:400px; padding:0 24px; }
     #ml-gate .g-title {
       font-family:var(--font-display, 'Playfair Display', Georgia, serif); font-size:2rem; font-weight:500;
-      color:var(--color-text, #2b180a); margin-bottom:8px;
+      color:var(--color-text, #1f1f1f); margin-bottom:8px;
     }
-    #ml-gate .g-sub { font-size:0.9rem; line-height:1.6; color:var(--color-text-muted, #6b5a4a); margin-bottom:28px; }
+    #ml-gate .g-sub { font-size:0.9rem; line-height:1.6; color:var(--color-text-muted, #555555); margin-bottom:28px; }
     #ml-gate form { display:flex; gap:8px; }
     #ml-gate input {
-      flex:1; min-width:0; padding:12px 20px; border:1.5px solid var(--color-border, #e0d4c6); border-radius:100px;
-      background:var(--color-bg-warm, #f6f0e9); font:inherit; font-size:0.875rem; color:var(--color-text, #2b180a); outline:none;
+      flex:1; min-width:0; padding:12px 20px; border:1.5px solid var(--color-border, #dcdcd8); border-radius:100px;
+      background:var(--color-bg-warm, #f2f2f0); font:inherit; font-size:0.875rem; color:var(--color-text, #1f1f1f); outline:none;
     }
     #ml-gate input:focus { border-color:var(--color-accent, #c8956c); }
     #ml-gate button {
       padding:12px 26px; border:0; border-radius:100px; cursor:pointer; font:inherit; font-size:0.875rem; font-weight:500;
-      background:var(--color-bg-dark, #2b180a); color:var(--color-bg, #fcf6ef);
+      background:var(--color-bg-dark, #1f1f1f); color:var(--color-bg, #fafaf9);
     }
     #ml-gate button:focus-visible { outline:2px solid var(--color-accent, #c8956c); outline-offset:3px; }
     #ml-gate .g-error { min-height:1.4em; margin-top:12px; font-size:0.82rem; color:#a5574c; }

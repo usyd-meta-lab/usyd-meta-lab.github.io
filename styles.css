@@ -5,16 +5,16 @@
 
 /* --- CSS Custom Properties --- */
 :root {
-    --color-bg: #fcf6ef;
-    --color-bg-warm: #f6f0e9;
-    --color-bg-card: #f0e8dd;
-    --color-bg-dark: #2b180a;
-    --color-text: #2b180a;
-    --color-text-muted: #6b5a4a;
-    --color-text-light: #9a8a7a;
+    --color-bg: #fafaf9;
+    --color-bg-warm: #f2f2f0;
+    --color-bg-card: #eaeae7;
+    --color-bg-dark: #1f1f1f;
+    --color-text: #1f1f1f;
+    --color-text-muted: #555555;
+    --color-text-light: #8a8a8a;
     --color-accent: #c8956c;
     --color-accent-hover: #b07a52;
-    --color-border: #e0d4c6;
+    --color-border: #dcdcd8;
     --color-white: #fff;
 
     --font-display: 'Playfair Display', Georgia, serif;
@@ -82,8 +82,8 @@ img {
     gap: 18px;
     padding: 48px 56px 48px 48px;
     border-radius: 16px;
-    background-color: #f2e8ce;
-    color: #1a1208;
+    background-color: #eaeae7;
+    color: #111111;
 }
 
 .animated-logo-icon {
@@ -95,7 +95,7 @@ img {
 }
 
 .brain-outline {
-    stroke: #2b180a;
+    stroke: #1f1f1f;
     stroke-width: 2.6;
     stroke-linejoin: round;
     stroke-dasharray: 290;
@@ -115,7 +115,7 @@ img {
 
 .brain-fold-l,
 .brain-fold-r {
-    stroke: #6b5a4a;
+    stroke: #555555;
     stroke-width: 1.4;
     opacity: 0.45;
     stroke-dasharray: 36;
@@ -131,7 +131,7 @@ img {
 }
 
 .brain-fold-c {
-    stroke: #6b5a4a;
+    stroke: #555555;
     stroke-width: 1.2;
     opacity: 0.28;
     stroke-dasharray: 30;
@@ -147,20 +147,20 @@ img {
 }
 
 .brain-lens {
-    stroke: #2b180a;
+    stroke: #1f1f1f;
     stroke-width: 3;
-    fill: #fcf6ef;
+    fill: #fafaf9;
     fill-opacity: 0.55;
 }
 
 .brain-handle {
-    stroke: #2b180a;
+    stroke: #1f1f1f;
     stroke-width: 4.5;
     stroke-linecap: round;
 }
 
 .brain-lens-fold-top {
-    stroke: #2b180a;
+    stroke: #1f1f1f;
     stroke-width: 1.8;
     opacity: 0.65;
     stroke-dasharray: 30;
@@ -169,7 +169,7 @@ img {
 }
 
 .brain-lens-fold-vert {
-    stroke: #6b5a4a;
+    stroke: #555555;
     stroke-width: 1.2;
     opacity: 0.35;
     stroke-dasharray: 20;
@@ -188,7 +188,7 @@ img {
 }
 
 .brain-smile {
-    stroke: #2b180a;
+    stroke: #1f1f1f;
     stroke-width: 2.2;
 }
 
@@ -223,7 +223,7 @@ img {
 .animated-logo-hero {
     width: 100%;
     justify-content: center;
-    box-shadow: 0 24px 72px rgba(43, 24, 10, 0.14);
+    box-shadow: 0 24px 72px rgba(31, 31, 31, 0.14);
 }
 
 .animated-logo-card {
@@ -250,8 +250,8 @@ img {
     height: 36px;
     padding: 6px;
     border-radius: 8px;
-    background-color: #f2e8ce;
-    color: #1a1208;
+    background-color: #eaeae7;
+    color: #111111;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -373,9 +373,9 @@ img {
 }
 
 .btn-primary:hover {
-    background-color: #3d2a18;
+    background-color: #333333;
     transform: translateY(-2px);
-    box-shadow: 0 8px 32px rgba(43, 24, 10, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 31, 31, 0.2);
 }
 
 .btn-secondary {
@@ -435,13 +435,13 @@ img {
     display: flex;
     align-items: center;
     gap: 40px;
-    background-color: rgba(252, 246, 239, 0.4);
+    background-color: rgba(250, 250, 249, 0.4);
     padding: 12px 32px;
     border-radius: 100px;
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(224, 212, 198, 0.6);
-    box-shadow: 0 4px 24px rgba(43, 24, 10, 0.04);
+    border: 1px solid rgba(220, 220, 216, 0.6);
+    box-shadow: 0 4px 24px rgba(31, 31, 31, 0.04);
 }
 
 .nav-links a {
@@ -493,7 +493,7 @@ img {
 .nav-links .nav-pill:hover,
 .mobile-menu-links .nav-pill:hover {
     color: var(--color-bg);
-    background-color: #3d2a18;
+    background-color: #333333;
 }
 
 .nav-toggle {
@@ -696,7 +696,7 @@ img {
     padding: 8px 20px;
     border: 1px solid var(--color-border);
     border-radius: 100px;
-    background-color: rgba(252, 246, 239, 0.5);
+    background-color: rgba(250, 250, 249, 0.5);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
 }
@@ -1026,7 +1026,7 @@ img {
 
 .research-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 24px 64px rgba(43, 24, 10, 0.08);
+    box-shadow: 0 24px 64px rgba(31, 31, 31, 0.08);
 }
 
 .research-card:hover::before {
@@ -1147,7 +1147,7 @@ img {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.74), rgba(246, 240, 233, 0.28));
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.74), rgba(242, 242, 240, 0.28));
 }
 
 .task-preview-play {
@@ -1156,7 +1156,7 @@ img {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: rgba(43, 24, 10, 0.04);
+    background-color: rgba(31, 31, 31, 0.04);
     color: var(--task-color);
     opacity: 0;
     transition: opacity 0.35s ease;
@@ -1556,7 +1556,7 @@ img {
     border-top: 0;
     border-left: 4px solid var(--task-color);
     border-radius: 0 0 12px 12px;
-    background-color: rgba(252, 246, 239, 0.72);
+    background-color: rgba(250, 250, 249, 0.72);
 }
 
 .task-domain {
@@ -1589,7 +1589,7 @@ img {
 
 @supports not (background-color: color-mix(in srgb, red, transparent)) {
     .task-preview-play svg {
-        background-color: rgba(43, 24, 10, 0.08);
+        background-color: rgba(31, 31, 31, 0.08);
     }
 }
 
@@ -1600,7 +1600,7 @@ img {
     height: 48px;
     border-radius: 50%;
     border: 1px solid var(--color-border);
-    background-color: rgba(252, 246, 239, 0.84);
+    background-color: rgba(250, 250, 249, 0.84);
     color: var(--color-text);
     display: flex;
     align-items: center;
@@ -1679,7 +1679,7 @@ img {
 
 .team-portrait:hover {
     transform: translateY(-4px);
-    box-shadow: 0 24px 64px rgba(43, 24, 10, 0.12);
+    box-shadow: 0 24px 64px rgba(31, 31, 31, 0.12);
 }
 
 .team-portrait img {
@@ -1757,7 +1757,7 @@ img {
     visibility: hidden;
     transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
     transform: translateX(-50%) translateY(16px);
-    box-shadow: 0 12px 40px rgba(43, 24, 10, 0.08);
+    box-shadow: 0 12px 40px rgba(31, 31, 31, 0.08);
     z-index: 10;
     white-space: nowrap;
 }
@@ -1971,7 +1971,7 @@ img {
 }
 
 .highlight-image-mark {
-    background-color: rgba(252, 246, 239, 0.9);
+    background-color: rgba(250, 250, 249, 0.9);
     padding: 18px;
 }
 
@@ -1999,7 +1999,7 @@ img {
 .highlight-card p {
     font-size: 1rem;
     line-height: 1.7;
-    color: rgba(252, 246, 239, 0.7);
+    color: rgba(250, 250, 249, 0.7);
     margin-bottom: 32px;
 }
 
@@ -2021,12 +2021,12 @@ img {
 
 .highlight-card .btn-secondary {
     color: var(--color-bg);
-    border-color: rgba(252, 246, 239, 0.28);
+    border-color: rgba(250, 250, 249, 0.28);
 }
 
 .highlight-card .btn-secondary:hover {
-    background-color: rgba(252, 246, 239, 0.08);
-    border-color: rgba(252, 246, 239, 0.52);
+    background-color: rgba(250, 250, 249, 0.08);
+    border-color: rgba(250, 250, 249, 0.52);
 }
 
 .news-carousel-btn {
@@ -2035,8 +2035,8 @@ img {
     width: 48px;
     height: 48px;
     border-radius: 50%;
-    border: 1px solid rgba(252, 246, 239, 0.24);
-    background-color: rgba(43, 24, 10, 0.72);
+    border: 1px solid rgba(250, 250, 249, 0.24);
+    background-color: rgba(31, 31, 31, 0.72);
     color: var(--color-bg);
     display: flex;
     align-items: center;
@@ -2113,7 +2113,7 @@ img {
 
 .resource-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 24px 64px rgba(43, 24, 10, 0.06);
+    box-shadow: 0 24px 64px rgba(31, 31, 31, 0.06);
 }
 
 .resource-icon {
@@ -2303,7 +2303,7 @@ img {
 
 .footer-left p {
     font-size: 0.875rem;
-    color: rgba(252, 246, 239, 0.5);
+    color: rgba(250, 250, 249, 0.5);
     line-height: 1.6;
 }
 
@@ -2319,7 +2319,7 @@ img {
 
 .footer-links a {
     font-size: 0.875rem;
-    color: rgba(252, 246, 239, 0.5);
+    color: rgba(250, 250, 249, 0.5);
     transition: color 0.3s ease;
 }
 
@@ -2334,7 +2334,7 @@ img {
 }
 
 .footer-social a {
-    color: rgba(252, 246, 239, 0.5);
+    color: rgba(250, 250, 249, 0.5);
     transition: color 0.3s ease;
 }
 
