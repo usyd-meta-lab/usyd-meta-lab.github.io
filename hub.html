@@ -13,15 +13,15 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <style>
 :root {
-  --color-bg:        #fafaf9;
+  --color-bg:        #ffffff;
   --color-bg-warm:   #f2f2f0;
   --color-bg-card:   #eaeae7;
-  --color-bg-dark:   #1f1f1f;
-  --color-text:      #1f1f1f;
-  --color-text-muted:#555555;
-  --color-text-light:#8a8a8a;
-  --color-accent:    #6f6f6f;
-  --color-accent-h:  #4a4a4a;
+  --color-bg-dark:   #161616;
+  --color-text:      #161616;
+  --color-text-muted:#3e3e3e;
+  --color-text-light:#6e6e6e;
+  --color-accent:    #8f3a2c;
+  --color-accent-h:  #742e23;
   --color-border:    #dcdcd8;
   --font-display:    'Playfair Display', Georgia, serif;
   --font-body:       'Inter', -apple-system, sans-serif;
@@ -73,13 +73,13 @@ a { color:inherit; text-decoration:none; }
   border-radius:18px;
   transition:all 0.4s var(--ease);
 }
-.panel:hover { transform:translateY(-3px); box-shadow:0 20px 48px rgba(31, 31, 31,0.06); border-color:var(--color-accent); }
+.panel:hover { transform:translateY(-3px); box-shadow:0 20px 48px rgba(22, 22, 22,0.06); border-color:var(--color-accent); }
 .panel-icon { width:56px; height:56px; color:var(--color-accent); display:flex; }
 .panel-icon svg { width:100%; height:100%; }
 .panel h2 { font-family:var(--font-display); font-size:1.5rem; font-weight:500; letter-spacing:-0.02em; }
 /* ── Panel that opens into a list of links ─────────────────────────────── */
 .panel--list { position:relative; overflow:hidden; cursor:pointer; }
-.panel--list.open { transform:none; border-color:var(--color-accent); box-shadow:0 20px 48px rgba(31, 31, 31,0.06); cursor:default; }
+.panel--list.open { transform:none; border-color:var(--color-accent); box-shadow:0 20px 48px rgba(22, 22, 22,0.06); cursor:default; }
 .panel-face {
   display:flex; flex-direction:column; align-items:center; gap:18px;
   background:none; border:0; padding:0; font:inherit; color:inherit; cursor:pointer;
@@ -125,7 +125,7 @@ a { color:inherit; text-decoration:none; }
 /* ── All-resources drawer ──────────────────────────────────────────────── */
 .drawer-backdrop {
   position:fixed; inset:0; z-index:100;
-  background:rgba(31, 31, 31,0.28);
+  background:rgba(22, 22, 22,0.28);
   opacity:0; transition:opacity 0.4s var(--ease);
 }
 .drawer {
@@ -133,7 +133,7 @@ a { color:inherit; text-decoration:none; }
   width:min(480px, 100%);
   display:flex; flex-direction:column;
   background:var(--color-bg); border-left:1px solid var(--color-border);
-  box-shadow:-24px 0 64px rgba(31, 31, 31,0.12);
+  box-shadow:-24px 0 64px rgba(22, 22, 22,0.12);
   transform:translateX(100%); transition:transform 0.5s var(--ease);
 }
 .drawer[hidden], .drawer-backdrop[hidden] { display:none; }
@@ -191,13 +191,13 @@ body.drawer-open .drawer { transform:none; }
   <a href="index.html" class="nav-logo" aria-label="USYD Meta Lab home">
     <span class="nav-logo-mark" aria-hidden="true">
       <svg viewBox="0 0 100 100" fill="none">
-        <path d="M28 62 Q14 60 14 46 Q14 34 24 30 Q24 18 36 18 Q40 12 50 14 Q60 12 64 18 Q76 18 76 30 Q86 34 86 46 Q86 60 72 62 Q68 70 60 70 Q54 74 50 72 Q46 74 40 70 Q32 70 28 62Z" stroke="#1f1f1f" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
-        <path d="M30 44 Q36 38 36 48 Q36 54 30 56" stroke="#555555" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.45"/>
-        <path d="M70 44 Q64 38 64 48 Q64 54 70 56" stroke="#555555" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.45"/>
-        <path d="M50 16 Q50 28 50 42" stroke="#555555" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.28"/>
-        <path d="M40 40 Q45 34 50 40 Q55 34 60 40" stroke="#1f1f1f" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.65"/>
-        <path d="M42 50 Q50 56 58 50" stroke="#1f1f1f" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/>
-        <path d="M50 34 Q50 40 50 50" stroke="#555555" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.35"/>
+        <path d="M28 62 Q14 60 14 46 Q14 34 24 30 Q24 18 36 18 Q40 12 50 14 Q60 12 64 18 Q76 18 76 30 Q86 34 86 46 Q86 60 72 62 Q68 70 60 70 Q54 74 50 72 Q46 74 40 70 Q32 70 28 62Z" stroke="#161616" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+        <path d="M30 44 Q36 38 36 48 Q36 54 30 56" stroke="#3e3e3e" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.45"/>
+        <path d="M70 44 Q64 38 64 48 Q64 54 70 56" stroke="#3e3e3e" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.45"/>
+        <path d="M50 16 Q50 28 50 42" stroke="#3e3e3e" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.28"/>
+        <path d="M40 40 Q45 34 50 40 Q55 34 60 40" stroke="#161616" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.65"/>
+        <path d="M42 50 Q50 56 58 50" stroke="#161616" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+        <path d="M50 34 Q50 40 50 50" stroke="#3e3e3e" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.35"/>
       </svg>
     </span>
     <span class="nav-logo-wordmark">

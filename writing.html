@@ -13,15 +13,15 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <style>
 :root {
-  --color-bg:        #fafaf9;
+  --color-bg:        #ffffff;
   --color-bg-warm:   #f2f2f0;
   --color-bg-card:   #eaeae7;
-  --color-bg-dark:   #1f1f1f;
-  --color-text:      #1f1f1f;
-  --color-text-muted:#555555;
-  --color-text-light:#8a8a8a;
-  --color-accent:    #6f6f6f;
-  --color-accent-h:  #4a4a4a;
+  --color-bg-dark:   #161616;
+  --color-text:      #161616;
+  --color-text-muted:#3e3e3e;
+  --color-text-light:#6e6e6e;
+  --color-accent:    #8f3a2c;
+  --color-accent-h:  #742e23;
   --color-border:    #dcdcd8;
   --font-display:    'Playfair Display', Georgia, serif;
   --font-body:       'Inter', -apple-system, sans-serif;
@@ -135,7 +135,7 @@ a { color:inherit; text-decoration:none; }
 .section-nav {
   position:sticky; top:0; z-index:20; margin:0 -16px 40px; padding:14px 16px;
   display:flex; justify-content:center;
-  background:rgba(250, 250, 249,0.88); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+  background:rgba(255, 255, 255,0.88); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
   border-bottom:1px solid transparent; transition:border-color 0.3s;
 }
 .section-nav.stuck { border-bottom-color:var(--color-border); }
@@ -184,14 +184,14 @@ a { color:inherit; text-decoration:none; }
 .prompt-body pre { background:var(--color-bg-dark); border-radius:12px; padding:18px 84px 18px 20px; }
 .prompt-body code {
   font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:0.8rem; line-height:1.65;
-  color:#fafaf9; white-space:pre-wrap; overflow-wrap:anywhere;
+  color:#ffffff; white-space:pre-wrap; overflow-wrap:anywhere;
 }
 .prompt-copy {
   position:absolute; top:10px; right:10px; font:500 0.75rem var(--font-body);
-  padding:6px 12px; border-radius:6px; border:1px solid rgba(250, 250, 249,0.25);
-  background:transparent; color:#fafaf9; cursor:pointer; transition:background 0.2s;
+  padding:6px 12px; border-radius:6px; border:1px solid rgba(255, 255, 255,0.25);
+  background:transparent; color:#ffffff; cursor:pointer; transition:background 0.2s;
 }
-.prompt-copy:hover { background:rgba(250, 250, 249,0.12); }
+.prompt-copy:hover { background:rgba(255, 255, 255,0.12); }
 .prompt-copy:focus-visible { outline:2px solid var(--color-accent); outline-offset:2px; }
 @media(max-width:600px){ .prompt-body { margin-left:0; } }
 
@@ -244,7 +244,7 @@ a { color:inherit; text-decoration:none; }
 .excerpt {
   position:relative; margin-top:4px; padding:22px 24px 20px;
   background:#fffdf9; border:1px solid var(--color-border); border-radius:4px;
-  box-shadow:0 1px 0 var(--color-border), 0 10px 24px -14px rgba(31, 31, 31,0.25);
+  box-shadow:0 1px 0 var(--color-border), 0 10px 24px -14px rgba(22, 22, 22,0.25);
 }
 .excerpt::before {
   content:"Example"; position:absolute; top:-9px; left:18px; padding:0 8px;
@@ -282,13 +282,13 @@ a { color:inherit; text-decoration:none; }
   <a href="hub.html" class="nav-logo" aria-label="Back to hub">
     <span class="nav-logo-mark" aria-hidden="true">
       <svg viewBox="0 0 100 100" fill="none">
-        <path d="M28 62 Q14 60 14 46 Q14 34 24 30 Q24 18 36 18 Q40 12 50 14 Q60 12 64 18 Q76 18 76 30 Q86 34 86 46 Q86 60 72 62 Q68 70 60 70 Q54 74 50 72 Q46 74 40 70 Q32 70 28 62Z" stroke="#1f1f1f" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
-        <path d="M30 44 Q36 38 36 48 Q36 54 30 56" stroke="#555555" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.45"/>
-        <path d="M70 44 Q64 38 64 48 Q64 54 70 56" stroke="#555555" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.45"/>
-        <path d="M50 16 Q50 28 50 42" stroke="#555555" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.28"/>
-        <path d="M40 40 Q45 34 50 40 Q55 34 60 40" stroke="#1f1f1f" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.65"/>
-        <path d="M42 50 Q50 56 58 50" stroke="#1f1f1f" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/>
-        <path d="M50 34 Q50 40 50 50" stroke="#555555" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.35"/>
+        <path d="M28 62 Q14 60 14 46 Q14 34 24 30 Q24 18 36 18 Q40 12 50 14 Q60 12 64 18 Q76 18 76 30 Q86 34 86 46 Q86 60 72 62 Q68 70 60 70 Q54 74 50 72 Q46 74 40 70 Q32 70 28 62Z" stroke="#161616" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+        <path d="M30 44 Q36 38 36 48 Q36 54 30 56" stroke="#3e3e3e" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.45"/>
+        <path d="M70 44 Q64 38 64 48 Q64 54 70 56" stroke="#3e3e3e" stroke-width="1.4" fill="none" stroke-linecap="round" opacity="0.45"/>
+        <path d="M50 16 Q50 28 50 42" stroke="#3e3e3e" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.28"/>
+        <path d="M40 40 Q45 34 50 40 Q55 34 60 40" stroke="#161616" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.65"/>
+        <path d="M42 50 Q50 56 58 50" stroke="#161616" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+        <path d="M50 34 Q50 40 50 50" stroke="#3e3e3e" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.35"/>
       </svg>
     </span>
     <span class="nav-logo-wordmark">
