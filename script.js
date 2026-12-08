@@ -124,6 +124,22 @@ function initTaskCarousel() {
     const dotsContainer = carousel.querySelector('[data-carousel-dots]');
     const tasks = [
         {
+            slug: 'meta-emotion',
+            title: 'Meta-Emotion Task',
+            domain: 'Emotion',
+            ability: 'Emotional Clarity',
+            color: '#B85C5C',
+            preview: 'meta-emotion'
+        },
+        {
+            slug: 'emotional-intelligence',
+            title: 'Emotional Intelligence',
+            domain: 'Emotion',
+            ability: 'Emotional Intelligence',
+            color: '#B85C5C',
+            preview: 'emotion-intel'
+        },
+        {
             slug: 'meta-dprime',
             title: "Meta-d' Perceptual Task",
             domain: 'Metacognition',
@@ -132,12 +148,12 @@ function initTaskCarousel() {
             preview: 'meta-dprime'
         },
         {
-            slug: 'matrix-reasoning',
-            title: 'Matrix Reasoning',
-            domain: 'Reasoning',
-            ability: 'Fluid Intelligence',
-            color: '#7B6CA8',
-            preview: 'matrix'
+            slug: 'relational-monitoring',
+            title: 'Relational Monitoring',
+            domain: 'Metacognition',
+            ability: 'Metacognitive Monitoring',
+            color: '#4A7C9E',
+            preview: 'relational'
         },
         {
             slug: 'category-learning',
@@ -148,12 +164,28 @@ function initTaskCarousel() {
             preview: 'beetle'
         },
         {
-            slug: 'meta-emotion',
-            title: 'Meta-Emotion Task',
-            domain: 'Emotion',
-            ability: 'Emotional Clarity',
-            color: '#B85C5C',
-            preview: 'meta-emotion'
+            slug: 'matrix-reasoning',
+            title: 'Matrix Reasoning',
+            domain: 'Reasoning',
+            ability: 'Fluid Intelligence',
+            color: '#7B6CA8',
+            preview: 'matrix'
+        },
+        {
+            slug: 'analogical-reasoning',
+            title: 'Analogical Reasoning',
+            domain: 'Reasoning',
+            ability: 'Relational Reasoning',
+            color: '#7B6CA8',
+            preview: 'analogical'
+        },
+        {
+            slug: 'complex-problem-solving',
+            title: 'Complex Problem Solving',
+            domain: 'Reasoning',
+            ability: 'Complex Problem Solving',
+            color: '#7B6CA8',
+            preview: 'complex'
         },
         {
             slug: 'beer-game',
@@ -172,44 +204,12 @@ function initTaskCarousel() {
             preview: 'latin'
         },
         {
-            slug: 'emotional-intelligence',
-            title: 'Emotional Intelligence',
-            domain: 'Emotion',
-            ability: 'Emotional Intelligence',
-            color: '#B85C5C',
-            preview: 'emotion-intel'
-        },
-        {
-            slug: 'complex-problem-solving',
-            title: 'Complex Problem Solving',
-            domain: 'Reasoning',
-            ability: 'Complex Problem Solving',
-            color: '#7B6CA8',
-            preview: 'complex'
-        },
-        {
             slug: 'tower-of-hanoi',
             title: 'Tower of Hanoi',
             domain: 'Executive Function',
             ability: 'Planning & Problem Solving',
             color: '#C4874A',
             preview: 'hanoi'
-        },
-        {
-            slug: 'relational-monitoring',
-            title: 'Relational Monitoring',
-            domain: 'Metacognition',
-            ability: 'Metacognitive Monitoring',
-            color: '#4A7C9E',
-            preview: 'relational'
-        },
-        {
-            slug: 'analogical-reasoning',
-            title: 'Analogical Reasoning',
-            domain: 'Reasoning',
-            ability: 'Relational Reasoning',
-            color: '#7B6CA8',
-            preview: 'analogical'
         },
         {
             slug: 'task-switching',
